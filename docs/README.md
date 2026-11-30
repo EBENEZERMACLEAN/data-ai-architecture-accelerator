@@ -5,4 +5,4 @@ Reusable architecture documentation templates (module M1). A later version gener
 - [Architecture document template](templates/architecture-document.md) — arc42 (lightweight), C4 context and containers, quality scenarios, risks, cost estimate and business case.
 - [ADR template](templates/adr.md) — one decision per file, append-only log.
 
-Worked example (fictitious client): [presales-architecture-kit — architecture document](https://github.com/<identifiant>/presales-architecture-kit/blob/main/docs/architecture/architecture-document.md).
+Worked example (fictitious client): [presales-architecture-kit — architecture document](https://github.com/EBENEZERMACLEAN/presales-architecture-kit/blob/main/docs/architecture/architecture-document.md).
