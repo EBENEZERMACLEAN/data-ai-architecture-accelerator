@@ -9,7 +9,7 @@ _To be completed._
 ## Architecture diagram
 _To be completed._
 ## Design choices and ADRs
-_To be completed._
+Gold layer modeled as Kimball star schemas: [data model](data-model/README.md) (conceptual, logical and physical levels) and [ADR-001](docs/adr/ADR-001-gold-kimball-star.md).
 ## Step-by-step deployment
 _To be completed._
 ## Data used
